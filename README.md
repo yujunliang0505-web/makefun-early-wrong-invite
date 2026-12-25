@@ -12,6 +12,14 @@ An entry for the [make.fun bounty](https://make.fun/bounty/u-quiet-sparrow-22-92
 > I'm not late, I'm early for the version of this meeting
 > where everyone finally admits the calendar invite was wrong.
 
+## Why this line
+
+Instead of inventing an obstacle, the excuse disputes the
+clock itself: the speaker is early, and the meeting is the
+thing that is wrong. Anyone who has stared at a calendar
+invite with the wrong time zone knows that confidence, and
+the line lets the reader borrow it for a second.
+
 ## Run it
 
     python3 main.py
